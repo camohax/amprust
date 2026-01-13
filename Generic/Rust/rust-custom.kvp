@@ -1,0 +1,11 @@
+GenericModule.Meta.AppConfigId=RustDedicated.Custom
+GenericModule.Meta.DisplayName=Rust Dedicated (Custom)
+GenericModule.Meta.Description=Facepunch Rust dedicated server (no Greelan).
+GenericModule.Meta.DisplayImageSource=https://files.facepunch.com/wiki/files/7081d/rust-logo.png
+GenericModule.Meta.OS=linux,windows
+
+GenericModule.SteamCMD.AppID=258550
+
+GenericModule.Application.Executable=RustDedicated
+GenericModule.Application.WorkingDirectory=.
+GenericModule.Application.UseSubprocess=true
