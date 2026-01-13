@@ -1,0 +1,52 @@
+{
+  "DisplayName": "Rust Dedicated (Custom)",
+  "Description": "Custom Rust template (no Greelan). Safe defaults, no duplicate args.",
+  "SupportsLinux": true,
+  "SupportsWindows": true,
+
+  "Install": {
+    "SteamCMDAppId": 258550
+  },
+
+  "Start": {
+    "Executable": "RustDedicated",
+    "WorkingDirectory": ".",
+    "Arguments": [
+      "-batchmode",
+      "-nographics",
+      "+server.identity", "{identity}",
+      "+server.hostname", "{server_hostname}",
+      "+server.description", "{server_description}",
+      "+server.motd", "{server_motd}",
+      "+server.level", "{server_level}",
+      "+server.seed", "{server_seed}",
+      "+server.worldsize", "{server_worldsize}",
+      "+server.maxplayers", "{server_maxplayers}",
+      "+server.port", "{server_port}",
+      "+server.queryport", "{query_port}",
+      "+rcon.port", "{rcon_port}",
+      "+rcon.password", "{rcon_password}",
+      "+rcon.web", "{rcon_web}"
+    ]
+  },
+
+  "Parameters": [
+    { "Key": "identity", "Name": "Server Identity", "Type": "text", "DefaultValue": "AMPRustServer" },
+
+    { "Key": "server_hostname", "Name": "Server Hostname", "Type": "text", "DefaultValue": "My Rust Server" },
+    { "Key": "server_description", "Name": "Server Description", "Type": "text", "DefaultValue": "Hosted with AMP" },
+    { "Key": "server_motd", "Name": "Server MOTD", "Type": "text", "DefaultValue": "Welcome!" },
+
+    { "Key": "server_level", "Name": "Map Type", "Type": "text", "DefaultValue": "Procedural Map" },
+    { "Key": "server_seed", "Name": "Map Seed", "Type": "number", "DefaultValue": 729069 },
+    { "Key": "server_worldsize", "Name": "World Size", "Type": "number", "DefaultValue": 4500 },
+    { "Key": "server_maxplayers", "Name": "Max Players", "Type": "number", "DefaultValue": 50 },
+
+    { "Key": "server_port", "Name": "Game Port", "Type": "number", "DefaultValue": 28015 },
+    { "Key": "query_port", "Name": "Query Port", "Type": "number", "DefaultValue": 28016 },
+
+    { "Key": "rcon_port", "Name": "RCON Port", "Type": "number", "DefaultValue": 28017 },
+    { "Key": "rcon_password", "Name": "RCON Password", "Type": "text", "DefaultValue": "ChangeMeNow123" },
+    { "Key": "rcon_web", "Name": "RCON Web (0/1)", "Type": "number", "DefaultValue": 1 }
+  ]
+}
